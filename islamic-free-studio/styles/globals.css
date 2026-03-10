@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=Noto+Naskh+Arabic:wght@400;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#020C1E;color:#EDE0C4;font-family:'Cinzel',Georgia,serif;min-height:100vh;overflow-x:hidden}
+input,button{font-family:inherit}
+input::placeholder{color:rgba(237,224,196,0.18)}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-thumb{background:rgba(212,175,55,0.22);border-radius:2px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.08}}
+@keyframes pulse{0%,100%{box-shadow:0 0 30px rgba(212,175,55,0.1)}50%{box-shadow:0 0 70px rgba(212,175,55,0.28)}}
+@keyframes shimmer{0%{background-position:200% center}100%{background-position:-200% center}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
